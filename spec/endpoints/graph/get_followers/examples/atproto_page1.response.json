@@ -32,33 +32,14 @@
         "indexedAt": "2026-09-03T00:15:32.501Z"
       },
       {
-        "did": "did:plc:eo5qah2eba55unbgdhwsucfj",
-        "handle": "muhannd.bsky.social",
-        "displayName": "",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eo5qah2eba55unbgdhwsucfj/bafkreibawz2zl7vmykgoswzhztvi65iz6qnretp4chtbk65lut5iqgtxg4",
-        "associated": {
-          "activitySubscription": {
-            "allowSubscriptions": "followers"
-          }
-        },
-        "viewer": {
-          "muted": false,
-          "mutedOnlyReposts": false,
-          "mutedOnlyQuoteposts": false,
-          "blockedBy": false
-        },
-        "labels": [],
-        "createdAt": "2026-09-09T15:46:59.953Z",
-        "indexedAt": "2026-09-09T15:49:46.666Z"
-      },
-      {
-        "did": "did:plc:tbxtbxp62s7fc7n5stc5dgvy",
-        "handle": "evolvingyourman.com",
-        "displayName": "EvolvingYourMan",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tbxtbxp62s7fc7n5stc5dgvy/bafkreigfsv42zftcivvaibmw5xds3nzv7kr26tw4ulrlwq47dqrd6smexq",
+        "did": "did:plc:sfkhomun2aj6x6qn3hj2oca7",
+        "handle": "jolesdobrega.bsky.social",
+        "displayName": "makita paquita",
+        "pronouns": "they/she",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:sfkhomun2aj6x6qn3hj2oca7/bafkreiboxdkmopc5bt2bmw6hc4iszlh3kiuns5wnn6kfrjzdrfsc4ven64",
         "associated": {
           "chat": {
-            "allowIncoming": "none"
+            "allowIncoming": "following"
           },
           "activitySubscription": {
             "allowSubscriptions": "followers"
@@ -71,9 +52,92 @@
           "blockedBy": false
         },
         "labels": [],
-        "createdAt": "2024-11-19T00:30:44.805Z",
-        "description": "Hi. I'm Emma. Visit me at http://EvolvingYourMan.com for my thoughts on strong women and loving female authority in a modern marriage. Self proclaimed sex geek!",
-        "indexedAt": "2026-04-20T23:24:55.648Z"
+        "createdAt": "2023-07-06T15:38:25.967Z",
+        "status": {
+          "uri": "at://did:plc:sfkhomun2aj6x6qn3hj2oca7/app.bsky.actor.status/self",
+          "cid": "bafyreidwiaj3i5lhbexcbqpqwdhdy3tqxfk35l7uaavxylbtfa5tzqyzqq",
+          "record": {
+            "$type": "app.bsky.actor.status",
+            "createdAt": "2026-11-05T21:49:36.085Z",
+            "durationMinutes": 240,
+            "embed": {
+              "$type": "app.bsky.embed.external",
+              "external": {
+                "$type": "app.bsky.embed.external#external",
+                "description": "YouTube video by Lula",
+                "thumb": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreibbzwjar5qfpgabtjwvpfibrc6lhqpg3j63tfrarnyvk5pv4wagdm"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 127205
+                },
+                "title": "Presidente Lula e Janones participam da Live da Vit\u00f3ria",
+                "uri": "https://www.youtube.com/live/It90qdPs3yY?is=pstTF8SVHKhfAN3_"
+              }
+            },
+            "status": "app.bsky.actor.status#live"
+          },
+          "status": "app.bsky.actor.status#live",
+          "embed": {
+            "external": {
+              "uri": "https://www.youtube.com/live/It90qdPs3yY?is=pstTF8SVHKhfAN3_",
+              "title": "Presidente Lula e Janones participam da Live da Vit\u00f3ria",
+              "description": "YouTube video by Lula",
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sfkhomun2aj6x6qn3hj2oca7/bafkreibbzwjar5qfpgabtjwvpfibrc6lhqpg3j63tfrarnyvk5pv4wagdm"
+            },
+            "$type": "app.bsky.embed.external#view"
+          },
+          "labels": [],
+          "expiresAt": "2026-11-06T01:49:36.085Z",
+          "isActive": false
+        },
+        "description": "nb | AuDHD | posts in pt-br, es or en | \ud83c\uddf5\ud83c\uddf8 \ud83c\udde7\ud83c\uddf7",
+        "indexedAt": "2026-11-09T23:17:07.575Z"
+      },
+      {
+        "did": "did:plc:g7j6qok5us4hjqlwjxwrrkjm",
+        "handle": "sharpiepls.com",
+        "displayName": "dapurplesharpie",
+        "pronouns": "she/her",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g7j6qok5us4hjqlwjxwrrkjm/bafkreidujb7awjjwdvjykmswiqyayryc2fzkmgrbandfxlbole2xefmw6y",
+        "associated": {
+          "chat": {
+            "allowIncoming": "all"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          },
+          "germ": {
+            "showButtonTo": "usersIFollow",
+            "messageMeUrl": "https://landing.ger.mx/newUser"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false
+        },
+        "labels": [],
+        "createdAt": "2023-08-01T23:24:55.882Z",
+        "verification": {
+          "verifications": [
+            {
+              "issuer": "did:plc:z72i7hdynmk6r22z27h6tvur",
+              "issuerDisplayName": "Bluesky",
+              "issuerHandle": "bsky.app",
+              "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3mcqb4vb5em2x",
+              "isValid": true,
+              "createdAt": "2026-01-18T23:17:03.215Z"
+            }
+          ],
+          "verifiedStatus": "valid",
+          "trustedVerifierStatus": "none"
+        },
+        "description": "(gaming)(host + vlogger) + techie = #SharpieVLOG \ud83d\udc23\nover 4\ufe0f\u20e38\ufe0f\u20e30\ufe0f\u20e3 days since my last league game \ud83e\udd79\nreplies off on most posts bc i said so \ud83d\ude24\ud83d\ude0a\n\n\ud83c\udfa4 \u2022 host: @GDoCExpo.com\n\ud83d\udcfb \u2022 podcast: @fgcast.com (on-hiatus)\n\nmore about me \u27a1\ufe0f www.sharpiepls.com",
+        "indexedAt": "2026-11-04T23:16:33.578Z"
       }
     ],
     "subject": {
@@ -111,9 +175,9 @@
         "verifiedStatus": "valid",
         "trustedVerifierStatus": "none"
       },
-      "description": "Social networking technology created by Bluesky. \n\nDeveloper-focused account. Follow @bsky.app for general announcements!\n\nBluesky API docs: docs.bsky.app\nAT Protocol specs: atproto.com",
-      "indexedAt": "2026-03-03T20:08:17.348Z"
+      "description": "An open source, decentralized protocol for building high-scale internet applications. \n\nBrought to you by the DevRel team at @bsky.app: @alex.bsky.team and @jimray.bsky.team",
+      "indexedAt": "2026-11-09T21:50:51.477Z"
     },
-    "cursor": "3mv3todgk2625"
+    "cursor": "3n3jzd62xayko"
   }
 }

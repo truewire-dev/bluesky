@@ -32,33 +32,14 @@
         "indexedAt": "2026-09-03T00:15:32.501Z"
       },
       {
-        "did": "did:plc:eo5qah2eba55unbgdhwsucfj",
-        "handle": "muhannd.bsky.social",
-        "displayName": "",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eo5qah2eba55unbgdhwsucfj/bafkreibawz2zl7vmykgoswzhztvi65iz6qnretp4chtbk65lut5iqgtxg4",
-        "associated": {
-          "activitySubscription": {
-            "allowSubscriptions": "followers"
-          }
-        },
-        "viewer": {
-          "muted": false,
-          "mutedOnlyReposts": false,
-          "mutedOnlyQuoteposts": false,
-          "blockedBy": false
-        },
-        "labels": [],
-        "createdAt": "2026-09-09T15:46:59.953Z",
-        "indexedAt": "2026-09-09T15:49:46.666Z"
-      },
-      {
-        "did": "did:plc:tbxtbxp62s7fc7n5stc5dgvy",
-        "handle": "evolvingyourman.com",
-        "displayName": "EvolvingYourMan",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tbxtbxp62s7fc7n5stc5dgvy/bafkreigfsv42zftcivvaibmw5xds3nzv7kr26tw4ulrlwq47dqrd6smexq",
+        "did": "did:plc:cql6gc7elpptzzrrb3ooc5eg",
+        "handle": "git-fed.bsky.social",
+        "displayName": "www.fedpromptly.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cql6gc7elpptzzrrb3ooc5eg/bafkreibl2xb5i7zahi2rotxvgzvvvlx6isml3yydti2bxi4fwbnsshntku",
         "associated": {
           "chat": {
-            "allowIncoming": "none"
+            "allowIncoming": "following",
+            "allowGroupInvites": "none"
           },
           "activitySubscription": {
             "allowSubscriptions": "followers"
@@ -71,9 +52,31 @@
           "blockedBy": false
         },
         "labels": [],
-        "createdAt": "2024-11-19T00:30:44.805Z",
-        "description": "Hi. I'm Emma. Visit me at http://EvolvingYourMan.com for my thoughts on strong women and loving female authority in a modern marriage. Self proclaimed sex geek!",
-        "indexedAt": "2026-04-20T23:24:55.648Z"
+        "createdAt": "2025-08-03T13:38:02.996Z",
+        "description": "\n\nONE EMAIL FOR EVERYTHING:\nmuseai@fedpromptly.com\n\nCode: 5F2V31\nJoin: https://muse.ai/join\nWeb: www.fedpromptly.com/tokens\n\nWelcome to FED-OS. \ud83e\uddf1",
+        "indexedAt": "2026-12-04T05:58:24.647Z"
+      },
+      {
+        "did": "did:plc:bhttijnjdjhfvk5z3eubctnt",
+        "handle": "acooliodude.dev",
+        "displayName": "Stefan",
+        "pronouns": "he/him",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bhttijnjdjhfvk5z3eubctnt/bafkreiegmnfmttrq67vs2vue42lshuh5j6udsnmhwijodwkwwbooyufzaq",
+        "associated": {
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false
+        },
+        "labels": [],
+        "createdAt": "2026-07-21T15:08:08.870Z",
+        "description": "Hello",
+        "indexedAt": "2026-12-07T16:48:39.846Z"
       }
     ],
     "subject": {
@@ -111,9 +114,9 @@
         "verifiedStatus": "valid",
         "trustedVerifierStatus": "none"
       },
-      "description": "Social networking technology created by Bluesky. \n\nDeveloper-focused account. Follow @bsky.app for general announcements!\n\nBluesky API docs: docs.bsky.app\nAT Protocol specs: atproto.com",
-      "indexedAt": "2026-03-03T20:08:17.348Z"
+      "description": "An open source, decentralized protocol for building high-scale internet applications. \n\nBrought to you by the DevRel team at @bsky.app: @alex.bsky.team and @jimray.bsky.team",
+      "indexedAt": "2026-11-09T21:50:51.477Z"
     },
-    "cursor": "3mv3todgk2625"
+    "cursor": "3n43spiw45h2w"
   }
 }

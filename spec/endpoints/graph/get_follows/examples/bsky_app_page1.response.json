@@ -3,51 +3,21 @@
   "payload": {
     "follows": [
       {
-        "did": "did:plc:rcbtnmlk2la67bm4po65oe23",
-        "handle": "mapquest.com",
-        "displayName": "MapQuest",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rcbtnmlk2la67bm4po65oe23/bafkreif4gnpczz35lb6abj3e3yi245hsb6wb4verg6pn66mpo2ovvy73j4",
-        "associated": {
-          "activitySubscription": {
-            "allowSubscriptions": "followers"
-          }
-        },
-        "viewer": {
-          "muted": false,
-          "mutedOnlyReposts": false,
-          "mutedOnlyQuoteposts": false,
-          "blockedBy": false
-        },
-        "labels": [],
-        "createdAt": "2024-11-21T21:11:36.371Z",
-        "verification": {
-          "verifications": [
-            {
-              "issuer": "did:plc:z72i7hdynmk6r22z27h6tvur",
-              "issuerDisplayName": "Bluesky",
-              "issuerHandle": "bsky.app",
-              "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3mu3nzi3w3m2k",
-              "isValid": true,
-              "createdAt": "2026-08-27T20:15:22.264Z"
-            }
-          ],
-          "verifiedStatus": "valid",
-          "trustedVerifierStatus": "none"
-        },
-        "description": "The OG of online mapping.\n\nGet the app on Android and iOS: lnk.bio/MapQuest",
-        "indexedAt": "2026-08-27T20:23:38.364Z"
-      },
-      {
-        "did": "did:plc:ragtjsm2j2vknwkz3zp4oxrd",
-        "handle": "pfrazee.com",
-        "displayName": "Paul Frazee",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ragtjsm2j2vknwkz3zp4oxrd/bafkreihhpqdyntku66himwor5wlhtdo44hllmngj2ofmbqnm25bdm454wq",
+        "did": "did:plc:qrllvid7s54k4hnwtqxwetrf",
+        "handle": "joshuajfriedman.com",
+        "displayName": "Joshua J. Friedman",
+        "pronouns": "he/him",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qrllvid7s54k4hnwtqxwetrf/bafkreihknkschqffbspk4lk7qtf2y2bgx36sirxw3ygztyqe3te2vlhjla",
         "associated": {
           "chat": {
             "allowIncoming": "following"
           },
           "activitySubscription": {
             "allowSubscriptions": "followers"
+          },
+          "germ": {
+            "showButtonTo": "usersIFollow",
+            "messageMeUrl": "https://landing.ger.mx/newUser"
           }
         },
         "viewer": {
@@ -57,33 +27,30 @@
           "blockedBy": false
         },
         "labels": [],
-        "createdAt": "2022-11-17T00:35:16.391Z",
+        "createdAt": "2023-04-27T14:31:59.735Z",
         "verification": {
           "verifications": [
             {
               "issuer": "did:plc:z72i7hdynmk6r22z27h6tvur",
               "issuerDisplayName": "Bluesky",
               "issuerHandle": "bsky.app",
-              "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3ltkwktj2hc2n",
+              "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3lndpywo5do2z",
               "isValid": true,
-              "createdAt": "2025-07-09T23:06:46.951Z"
+              "createdAt": "2025-04-21T10:49:35.926Z"
             }
           ],
           "verifiedStatus": "valid",
           "trustedVerifierStatus": "none"
         },
-        "description": "CTO at Bluesky. Not a nerd.",
-        "indexedAt": "2026-02-09T17:34:52.546Z"
+        "description": "head of community @ bluesky (official)\nmayor of bluesky (unofficial)\n\n\"A nice gentleman\" \u2014Eric Idle",
+        "indexedAt": "2026-12-06T18:38:42.042Z"
       },
       {
-        "did": "did:plc:t5pur7eruxfgxy7ynpfrmg2w",
-        "handle": "chiitan.love",
-        "displayName": "Chiitan\ud83c\udf08\u3061\u3043\u305f\u3093\u2606",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t5pur7eruxfgxy7ynpfrmg2w/bafkreihtj5bb6lvdlrcyun7fsdmw5e5je6qdvcfznetsitmkq4lx2slvky",
+        "did": "did:plc:gydz4ootczqwcpuq3q2nkzd5",
+        "handle": "chicagocta.bsky.social",
+        "displayName": "cta",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gydz4ootczqwcpuq3q2nkzd5/bafkreihqtqlfvw7o24mbtk45zyfwo33nalah7xxk2g4m5qwk436nio6lny",
         "associated": {
-          "chat": {
-            "allowIncoming": "all"
-          },
           "activitySubscription": {
             "allowSubscriptions": "followers"
           }
@@ -95,23 +62,107 @@
           "blockedBy": false
         },
         "labels": [],
-        "createdAt": "2024-02-07T14:03:04.704Z",
+        "createdAt": "2023-08-25T21:57:01.347Z",
         "verification": {
           "verifications": [
             {
               "issuer": "did:plc:z72i7hdynmk6r22z27h6tvur",
               "issuerDisplayName": "Bluesky",
               "issuerHandle": "bsky.app",
-              "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3lw6ixnv72o2u",
+              "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3mscbmjv4hc2b",
               "isValid": true,
-              "createdAt": "2025-08-12T04:47:02.909Z"
+              "createdAt": "2026-08-05T00:31:37.928Z"
             }
           ],
           "verifiedStatus": "valid",
           "trustedVerifierStatus": "none"
         },
-        "description": "I'm chiitan Japanese crazy mascot\n\ud83c\udff3\ufe0f\u200d\u26a7\ufe0fChiitan is a transgender ally\ud83c\udff3\ufe0f\u200d\ud83c\udf08\nBL,furry,YURI,Yume LOVE\ud83e\udd0d\n\nX https://x.com/chiitan7407/\nIG http://instagram.com/chiitan7407/\nYouTube https://www.youtube.com/@chiitan\nTIKTOK https://www.tiktok.com/@love2chiitan",
-        "indexedAt": "2026-09-09T01:56:00.765Z"
+        "description": "Official account of the Chicago Transit Authority. \n\nDelivering quality, affordable transit services that link people, jobs and communities.\n\nFor customer support head to transitchicago.com/contact",
+        "indexedAt": "2026-11-28T18:53:18.948Z"
+      },
+      {
+        "did": "did:plc:4hodhjl2kposuchzvpiviwps",
+        "handle": "brittanyellich.com",
+        "displayName": "Brittany Ellich",
+        "pronouns": "she/her",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:4hodhjl2kposuchzvpiviwps/bafkreid4dgoizq6ihhutmccyl7c546tjxgipw7nao4iq5a7scpqnaoihzy",
+        "associated": {
+          "chat": {
+            "allowIncoming": "all",
+            "allowGroupInvites": "all"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          },
+          "germ": {
+            "showButtonTo": "usersIFollow",
+            "messageMeUrl": "https://landing.ger.mx/newUser"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false
+        },
+        "labels": [],
+        "createdAt": "2024-11-19T00:01:55.607Z",
+        "verification": {
+          "verifications": [
+            {
+              "issuer": "did:plc:z72i7hdynmk6r22z27h6tvur",
+              "issuerDisplayName": "Bluesky",
+              "issuerHandle": "bsky.app",
+              "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3mms2rnaady2v",
+              "isValid": true,
+              "createdAt": "2026-05-26T22:40:39.002Z"
+            }
+          ],
+          "verifiedStatus": "valid",
+          "trustedVerifierStatus": "none"
+        },
+        "status": {
+          "uri": "at://did:plc:4hodhjl2kposuchzvpiviwps/app.bsky.actor.status/self",
+          "cid": "bafyreif3mvaahmxrctm6uwmcqs4wjex5malc5cxxcltgrg4kfw24aogdea",
+          "record": {
+            "$type": "app.bsky.actor.status",
+            "createdAt": "2026-08-11T16:01:43.326Z",
+            "durationMinutes": 60,
+            "embed": {
+              "$type": "app.bsky.embed.external",
+              "external": {
+                "$type": "app.bsky.embed.external#external",
+                "description": "Readalong with @brittanyellich.com starting soon!",
+                "thumb": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreighpny4prncv3qdo3nlv7po75rk7rkmisicu4mtxrjinl7tsrkyxy"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 142691
+                },
+                "title": "@iame.li's livestream on Streamplace",
+                "uri": "https://stream.place/iame.li"
+              }
+            },
+            "status": "app.bsky.actor.status#live"
+          },
+          "status": "app.bsky.actor.status#live",
+          "embed": {
+            "external": {
+              "uri": "https://stream.place/iame.li",
+              "title": "@iame.li's livestream on Streamplace",
+              "description": "Readalong with @brittanyellich.com starting soon!",
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4hodhjl2kposuchzvpiviwps/bafkreighpny4prncv3qdo3nlv7po75rk7rkmisicu4mtxrjinl7tsrkyxy"
+            },
+            "$type": "app.bsky.embed.external#view"
+          },
+          "labels": [],
+          "expiresAt": "2026-08-11T17:01:43.326Z",
+          "isActive": false
+        },
+        "description": "Software engineer @bsky.app exploring the Atmosphere with @attie.ai\n\nTopics: accessibility, refactoring, AI & career growth\n\n#pdx #ai #atproto",
+        "indexedAt": "2026-12-05T18:07:14.850Z"
       }
     ],
     "subject": {
@@ -141,9 +192,49 @@
         "verifiedStatus": "none",
         "trustedVerifierStatus": "valid"
       },
+      "status": {
+        "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.actor.status/self",
+        "cid": "bafyreihkojqw7p22odgjcbzjh5sh4vrntow24sd4nvntpqnddrd5pqma44",
+        "record": {
+          "$type": "app.bsky.actor.status",
+          "createdAt": "2026-10-20T16:00:37.680Z",
+          "durationMinutes": 60,
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "$type": "app.bsky.embed.external#external",
+              "description": "Elon Take The Wheel Livestream: Alex Gibney, Director of \"MUSK\"",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreifbiu2m3dnnhmzq4dk6u4227p3xuq3zzqhhzvibhuojnz6unengny"
+                },
+                "mimeType": "image/jpeg",
+                "size": 195438
+              },
+              "title": "e.w. niedermeyer is live on Streamplace",
+              "uri": "https://stream.place/niedermeyer.online"
+            }
+          },
+          "status": "app.bsky.actor.status#live"
+        },
+        "status": "app.bsky.actor.status#live",
+        "embed": {
+          "external": {
+            "uri": "https://stream.place/niedermeyer.online",
+            "title": "e.w. niedermeyer is live on Streamplace",
+            "description": "Elon Take The Wheel Livestream: Alex Gibney, Director of \"MUSK\"",
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreifbiu2m3dnnhmzq4dk6u4227p3xuq3zzqhhzvibhuojnz6unengny"
+          },
+          "$type": "app.bsky.embed.external#view"
+        },
+        "labels": [],
+        "expiresAt": "2026-10-20T17:00:37.680Z",
+        "isActive": false
+      },
       "description": "official Bluesky account (check username\ud83d\udc46)\n\nBugs, feature requests, feedback: support@bsky.app",
-      "indexedAt": "2025-10-27T21:05:26.152Z"
+      "indexedAt": "2026-11-04T15:41:10.973Z"
     },
-    "cursor": "3mtwn3g7wvf2k"
+    "cursor": "3n3ufyx5oh72e"
   }
 }

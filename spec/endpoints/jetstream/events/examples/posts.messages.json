@@ -1,451 +1,221 @@
 [
   {
-    "did": "did:plc:v2hj3xiqip5c6dzes6vyq6pu",
-    "time_us": 1788971264793600,
+    "did": "did:plc:ad3pnkmkta2cuhv2io5bxvo6",
+    "time_us": 1796667233803020,
+    "cursor": 28267842134,
     "kind": "commit",
     "commit": {
-      "rev": "3mv3xeetru42x",
+      "rev": "3n43ws5uict2x",
       "operation": "create",
       "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xkxli7k2s",
+      "rkey": "3n43ws5pi2k25",
       "record": {
         "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:31:24.495Z",
+        "createdAt": "2026-12-07T18:13:53.451Z",
         "langs": [
           "en"
         ],
         "reply": {
           "parent": {
-            "cid": "bafyreidewdyetiiw2sqrlxogr7phqfvhc4ysefzgfvobacu2hddg4m46ti",
-            "uri": "at://did:plc:daixvyhfhkw3hwaepdcf5745/app.bsky.feed.post/3mv3wx5h4qk2f"
+            "cid": "bafyreid24lynsiqgpfcgikdujhtp46ue3bf4puae77p352l5cb4a2edrae",
+            "uri": "at://did:plc:fmrh6djnnp2erv24plwkj2u7/app.bsky.feed.post/3n43w66myzc2x"
           },
           "root": {
-            "cid": "bafyreihlp6uw7exg46ps2sduxbdho6fqd25ql6lc7nvefw3jpcbl5ayekq",
-            "uri": "at://did:plc:omwy5o45srwqlgj65adjoooz/app.bsky.feed.post/3mv3wi7cmjs2n"
+            "cid": "bafyreid24lynsiqgpfcgikdujhtp46ue3bf4puae77p352l5cb4a2edrae",
+            "uri": "at://did:plc:fmrh6djnnp2erv24plwkj2u7/app.bsky.feed.post/3n43w66myzc2x"
           }
         },
-        "text": "\"mir der scheinheiligkeit von jack the ripper\"\n\n\"Asyltourismus\"\n\n\"Bis zur letzten Patrone\""
+        "text": "Magic really does bring people together 😂\n\nI’m holding out for Zurgo Ice-Smasher, or maybe Alesha, Who Smiles At Democratic Socialism"
       },
-      "cid": "bafyreiawhwe3ijsgsxg4a7gbxyiphbwyjhiryjw2eorii3zed4ikeoq5le"
+      "cid": "bafyreia7pz7arhojrqwonvwg5o7pup5ttcbqywelbji2yjopebva5c6msm"
     }
   },
   {
-    "did": "did:plc:u7gnh2exqxgfem5rcq27p3bp",
-    "time_us": 1788971264805772,
+    "did": "did:plc:ugyj5xhkvb6v2j43ha7ibbct",
+    "time_us": 1796667233803051,
+    "cursor": 28267842140,
     "kind": "commit",
     "commit": {
-      "rev": "3mv3xefulxd2t",
+      "rev": "3n43ws5ukfc2o",
       "operation": "create",
       "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xeflqxk2l",
+      "rkey": "3n43ws5ubm22o",
       "record": {
         "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:44.302Z",
-        "langs": [
-          "de"
-        ],
-        "reply": {
-          "parent": {
-            "cid": "bafyreia3lszhie6pmh3ewddqp2mwnzb4i4laiq63qyw3icpsa5hwfpjb4y",
-            "uri": "at://did:plc:34yzvxvcluoeegw2tde5jubz/app.bsky.feed.post/3mv3pfzy44k2g"
-          },
-          "root": {
-            "cid": "bafyreia3lszhie6pmh3ewddqp2mwnzb4i4laiq63qyw3icpsa5hwfpjb4y",
-            "uri": "at://did:plc:34yzvxvcluoeegw2tde5jubz/app.bsky.feed.post/3mv3pfzy44k2g"
-          }
-        },
-        "text": "Kühlschrank"
-      },
-      "cid": "bafyreih5l5g4i3mwmdcw6wqapp7cofxanreigh4jttoeducg2elhhm7iwe"
-    }
-  },
-  {
-    "did": "did:plc:7bhy3yf5z2of3c4qblu4icps",
-    "time_us": 1788971264809338,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xefuazs2t",
-      "operation": "create",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xeeexqs2e",
-      "record": {
-        "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:43.031Z",
-        "langs": [
-          "ja"
-        ],
-        "text": "Eu tava pensando em levar minha irmã para o judô para ela emagrecer"
-      },
-      "cid": "bafyreiatwf3odhnkgjvditd36alr2hrkqok6yxytd5bgauvjwhegnjyuya"
-    }
-  },
-  {
-    "did": "did:plc:i4vghehjfnj46354zswfally",
-    "time_us": 1788971264823546,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xefq2qe25",
-      "operation": "create",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xefcpvk2n",
-      "record": {
-        "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:44.007Z",
-        "langs": [
-          "it"
-        ],
-        "reply": {
-          "parent": {
-            "cid": "bafyreigjhkrzruvnigdbv6igxcumbi7anbl4quk2li7gpxfjtyo6qnkokm",
-            "uri": "at://did:plc:zr5krruo7ypqn5ygnjsg6ugm/app.bsky.feed.post/3mq2k2rfj4s2n"
-          },
-          "root": {
-            "cid": "bafyreigjhkrzruvnigdbv6igxcumbi7anbl4quk2li7gpxfjtyo6qnkokm",
-            "uri": "at://did:plc:zr5krruo7ypqn5ygnjsg6ugm/app.bsky.feed.post/3mq2k2rfj4s2n"
-          }
-        },
-        "text": "Da ciucciarle per ore"
-      },
-      "cid": "bafyreiedytdss4lc3uxd3s6rx3z3mdffeghofzrhczv7b5lbrnvgmlg2g4"
-    }
-  },
-  {
-    "did": "did:plc:hqsglb3tfognjouamxja3fzf",
-    "time_us": 1788971264834393,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xefwh6h2r",
-      "operation": "create",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xedy3nc2l",
-      "record": {
-        "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:42.610Z",
-        "langs": [
-          "de"
-        ],
-        "reply": {
-          "parent": {
-            "cid": "bafyreialqejp64rlmv5ccyw3whgmm4e5tdnp3dce7bqxpno4s7bgbdjb7i",
-            "uri": "at://did:plc:2y4fpd7ppnz2lkmg76i2lse5/app.bsky.feed.post/3mv3vkhyzoc2n"
-          },
-          "root": {
-            "cid": "bafyreialqejp64rlmv5ccyw3whgmm4e5tdnp3dce7bqxpno4s7bgbdjb7i",
-            "uri": "at://did:plc:2y4fpd7ppnz2lkmg76i2lse5/app.bsky.feed.post/3mv3vkhyzoc2n"
-          }
-        },
-        "text": "Sehr ehrlose Damen und Herren, ..."
-      },
-      "cid": "bafyreidn2z3a2iybkryeavxw5ckbfkgsy4dblgtqk3r4w4ggia4guzqpja"
-    }
-  },
-  {
-    "did": "did:plc:hk5kx3doddx2i257vt6cnwoq",
-    "time_us": 1788971264844973,
-    "kind": "account",
-    "account": {
-      "active": false,
-      "did": "did:plc:hk5kx3doddx2i257vt6cnwoq",
-      "seq": 33472073575,
-      "status": "takendown",
-      "time": "2026-09-09T16:27:44.292Z"
-    }
-  },
-  {
-    "did": "did:plc:4nt6nwx353a3xxo5mzjiy4ha",
-    "time_us": 1788971264865916,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xeexrvt2v",
-      "operation": "create",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xeexmzl2v",
-      "record": {
-        "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:43.627Z",
+        "createdAt": "2026-12-07T18:13:53.000Z",
         "facets": [
           {
             "features": [
               {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://bsky.app/profile/caoyaosan.bsky.social/post/3mv3xe65iws2t"
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "myrongainesx"
               }
             ],
             "index": {
-              "byteEnd": 106,
-              "byteStart": 84
-            }
-          },
-          {
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://poll.blue/p/UxAWrI/1"
-              }
-            ],
-            "index": {
-              "byteEnd": 157,
-              "byteStart": 126
-            }
-          },
-          {
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://poll.blue/p/UxAWrI/2"
-              }
-            ],
-            "index": {
-              "byteEnd": 203,
-              "byteStart": 163
-            }
-          },
-          {
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://poll.blue/p/UxAWrI/3"
-              }
-            ],
-            "index": {
-              "byteEnd": 231,
-              "byteStart": 209
-            }
-          },
-          {
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://poll.blue/p/UxAWrI/4"
-              }
-            ],
-            "index": {
-              "byteEnd": 293,
-              "byteStart": 237
-            }
-          },
-          {
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://poll.blue/p/UxAWrI/0"
-              }
-            ],
-            "index": {
-              "byteEnd": 312,
-              "byteStart": 295
-            }
-          },
-          {
-            "features": [
-              {
-                "$type": "blue.poll.post.facet#question"
-              }
-            ],
-            "index": {
-              "byteEnd": 74,
+              "byteEnd": 13,
               "byteStart": 0
             }
           },
           {
             "features": [
               {
-                "$type": "blue.poll.post.facet#option",
-                "number": 1
-              }
-            ],
-            "index": {
-              "byteEnd": 157,
-              "byteStart": 126
-            }
-          },
-          {
-            "features": [
-              {
-                "$type": "blue.poll.post.facet#option",
-                "number": 2
-              }
-            ],
-            "index": {
-              "byteEnd": 203,
-              "byteStart": 163
-            }
-          },
-          {
-            "features": [
-              {
-                "$type": "blue.poll.post.facet#option",
-                "number": 3
-              }
-            ],
-            "index": {
-              "byteEnd": 231,
-              "byteStart": 209
-            }
-          },
-          {
-            "features": [
-              {
-                "$type": "blue.poll.post.facet#option",
-                "number": 4
-              }
-            ],
-            "index": {
-              "byteEnd": 293,
-              "byteStart": 237
-            }
-          }
-        ],
-        "reply": {
-          "parent": {
-            "cid": "bafyreicrag7om3sn2z2dzy22mycvwzvlcs2uwf6ialq2qrjzgl2b542bh4",
-            "uri": "at://did:plc:gf5nkh7cw4tumkrhmo3hye6t/app.bsky.feed.post/3mv3xe65iws2t"
-          },
-          "root": {
-            "cid": "bafyreicrag7om3sn2z2dzy22mycvwzvlcs2uwf6ialq2qrjzgl2b542bh4",
-            "uri": "at://did:plc:gf5nkh7cw4tumkrhmo3hye6t/app.bsky.feed.post/3mv3xe65iws2t"
-          }
-        },
-        "text": "\"李晟さんの上陸ドラマで一番お気に入りのキャラは？\" asked by @caoyaosan.bsky.social. Vote below!\n\n🅰 恋心は玉の如き 秦姨娘\n🅱 メモリーズ・オブ・ラブ 辛迪\n🅲 ハンシュク 鄧綏\n🅳 上記以外(よければリプで教えてください)\n\n📊 Show results"
-      },
-      "cid": "bafyreib2tqzmzyv2ifeflfaj3sethlykklthpfioc3biun4x5fuq2hfboe"
-    }
-  },
-  {
-    "did": "did:plc:sfa3vnvpxpygwqv3gyn5l3bg",
-    "time_us": 1788971264884498,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xefjogq2h",
-      "operation": "create",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xedamo22a",
-      "record": {
-        "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:41.840Z",
-        "langs": [
-          "ja"
-        ],
-        "text": "フロイドはエビを踊り食いしない……？じゃねーよどういうことなの。"
-      },
-      "cid": "bafyreibt4jxhtx6cia6s6xsh7mabzd3dimlv6uy66dojvex7p3h75mvcd4"
-    }
-  },
-  {
-    "did": "did:plc:zvzrhrq3fhuuq6podxhi5tyz",
-    "time_us": 1788971264895420,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xef62gu2l",
-      "operation": "create",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xefli6c2g",
-      "record": {
-        "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:44.292Z",
-        "langs": [
-          "en"
-        ],
-        "reply": {
-          "parent": {
-            "cid": "bafyreifjsydzoqcrcbobwnzhijwdvzflch726w7vdf73wxv3gnbdtcq53m",
-            "uri": "at://did:plc:6hit5rjdbmlnscmuk4bbtmuc/app.bsky.feed.post/3mv3x3um3x22c"
-          },
-          "root": {
-            "cid": "bafyreifjsydzoqcrcbobwnzhijwdvzflch726w7vdf73wxv3gnbdtcq53m",
-            "uri": "at://did:plc:6hit5rjdbmlnscmuk4bbtmuc/app.bsky.feed.post/3mv3x3um3x22c"
-          }
-        },
-        "text": "Doing my yearly insider threat training right now and yeah what's the point?"
-      },
-      "cid": "bafyreiaz43hvkkmi4en2cktljtwt3cgkrrndfmhzayq7ph65ynp4keh3tm"
-    }
-  },
-  {
-    "did": "did:plc:u4wrevnt3lps7sn5zfrulhso",
-    "time_us": 1788971264937179,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xefjkvi2k",
-      "operation": "create",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xeghbt227",
-      "record": {
-        "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:45.202Z",
-        "langs": [
-          "en"
-        ],
-        "reply": {
-          "parent": {
-            "cid": "bafyreib2i2j7txp37ag5ewvm6t6m54ahw3ouljwk2gl2g2rh4s2u2wegka",
-            "uri": "at://did:plc:wba3smotebrgouszvj5innh4/app.bsky.feed.post/3mv3udoeeec2r"
-          },
-          "root": {
-            "cid": "bafyreidysx5q5mnyo77kelhcj7puegr5qxfwgpxes5af6maw77yj3n2voe",
-            "uri": "at://did:plc:wba3smotebrgouszvj5innh4/app.bsky.feed.post/3mv3ub5v27c2r"
-          }
-        },
-        "text": "I mean the 51st is the alternative model, but it's fairly narrow in what it can do. \n\nBig journalism has always been a business, but the old model is broken because people no longer want to pay. Thus we are subjected to the whims of those who will pay."
-      },
-      "cid": "bafyreifs54v7a6dzwvqm3ewwqav4z5e2ymehuidmnbcy6dlxy5ti5ivyom"
-    }
-  },
-  {
-    "did": "did:plc:zljtwykya7uopxvhizwdn52o",
-    "time_us": 1788971264987856,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xefhb2v2p",
-      "operation": "create",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xefh37f2p",
-      "record": {
-        "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:44Z",
-        "facets": [
-          {
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://whale-alert.io/transaction/bitcoin/7b776a1a368a49b5de3773eea8ac886f87617c9ca35b9547a5bf9cd8697329a7"
-              }
-            ],
-            "index": {
-              "byteEnd": 215,
-              "byteStart": 108
-            }
-          }
-        ],
-        "text": "🚨 🚨 🚨 🚨  1,167 $BTC (91,678,273 USD) transferred from unknown wallet to Coinbase Institutional\n\nhttps://whale-alert.io/transaction/bitcoin/7b776a1a368a49b5de3773eea8ac886f87617c9ca35b9547a5bf9cd8697329a7"
-      },
-      "cid": "bafyreiayoxs4obiwpcbwmhwn5uwkhlhjidch5g4zbdpf4qzxyt37oel4ry"
-    }
-  },
-  {
-    "did": "did:plc:lyr2nmjy7wmxadcfqdewmh7j",
-    "time_us": 1788971265005254,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xefzqwo2c",
-      "operation": "create",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xef4hpc2d",
-      "record": {
-        "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:43.802Z",
-        "facets": [
-          {
-            "$type": "app.bsky.richtext.facet",
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#mention",
-                "did": "did:plc:x7dbyx3g63gf57iofycl6n5u"
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "kickban"
               }
             ],
             "index": {
               "byteEnd": 22,
-              "byteStart": 0
+              "byteStart": 14
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://kick.com/coolfartkid"
+              }
+            ],
+            "index": {
+              "byteEnd": 34,
+              "byteStart": 23
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://kick.com/hulksrt1"
+              }
+            ],
+            "index": {
+              "byteEnd": 58,
+              "byteStart": 50
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://kick.com/myrongainesx"
+              }
+            ],
+            "index": {
+              "byteEnd": 139,
+              "byteStart": 118
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "#myrongainesx #kickban\ncoolfartkid 🔨 BANNED by HulkSRT1 (after 8s)\n\"PUT THE WHEEL INSIDE THE PILLAR @myrongainesx\"\nkick.com/myrongainesx"
+      },
+      "cid": "bafyreibjpoqasp634hlzvgjwmomi6drkzpmvrtubo4nloyvdqd544qlqky"
+    }
+  },
+  {
+    "did": "did:plc:ncezexlbcpltuje2eicb5hei",
+    "time_us": 1796667233803061,
+    "cursor": 28267842141,
+    "kind": "commit",
+    "commit": {
+      "rev": "3n43ws5bo7x2h",
+      "operation": "create",
+      "collection": "app.bsky.feed.post",
+      "rkey": "3n43ws53hgk2z",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-07T18:13:52.795Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreid7smls22befzdhtqrf5xkvdlezmasoze3cw4cgpuvcthxe5aqpfa",
+            "uri": "at://did:plc:zuxc6rd7qu2nfz7glvsro73f/app.bsky.feed.post/3n43w63m4gk22"
+          }
+        },
+        "langs": [
+          "es"
+        ],
+        "text": "Llega tarde, como siempre."
+      },
+      "cid": "bafyreifd4p5qkjerokfmnoo22nboi2prdtxgqrqzemixwdyhy7fnnzszdi"
+    }
+  },
+  {
+    "did": "did:plc:jjhh73h737yndrc4cf32i2ba",
+    "time_us": 1796667233803069,
+    "cursor": 28267842142,
+    "kind": "commit",
+    "commit": {
+      "rev": "3n43ws5ptbb2y",
+      "operation": "create",
+      "collection": "app.bsky.feed.post",
+      "rkey": "3n43ws5jgp222",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-07T18:13:53.253Z",
+        "langs": [
+          "ja"
+        ],
+        "text": "髪をたばねるみあ"
+      },
+      "cid": "bafyreidws6de3nlepxaa7ctlbhhkd6pbqky4ybzvwxr7s7vbgxlg6snflu"
+    }
+  },
+  {
+    "did": "did:plc:cqzt5txxxppfioexgyvzj4ur",
+    "time_us": 1796667233803076,
+    "cursor": 28267842144,
+    "kind": "identity",
+    "identity": {
+      "did": "did:plc:cqzt5txxxppfioexgyvzj4ur",
+      "seq": 36260033674,
+      "time": "2026-12-07T18:13:53.580Z"
+    }
+  },
+  {
+    "did": "did:plc:cqzt76f2qdlgi2gfo6czhjxp",
+    "time_us": 1796667233803087,
+    "cursor": 28267842146,
+    "kind": "identity",
+    "identity": {
+      "did": "did:plc:cqzt76f2qdlgi2gfo6czhjxp",
+      "seq": 36260033678,
+      "time": "2026-12-07T18:13:53.467Z"
+    }
+  },
+  {
+    "did": "did:plc:xk46z3dgip46pojdxgtbfngw",
+    "time_us": 1796667233803105,
+    "cursor": 28267842152,
+    "kind": "commit",
+    "commit": {
+      "rev": "3n43ws5l2me2z",
+      "operation": "create",
+      "collection": "app.bsky.feed.post",
+      "rkey": "3n43ws5dhc22o",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-07T18:13:53.056Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "",
+            "title": "Convention Agenda - The 1776 Wiki",
+            "uri": "https://wiki.the1776.org/wiki/Convention_Agenda"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://wiki.the1776.org/wiki/Convention_Agenda"
+              }
+            ],
+            "index": {
+              "byteEnd": 258,
+              "byteStart": 226
             }
           }
         ],
@@ -454,185 +224,502 @@
         ],
         "reply": {
           "parent": {
-            "cid": "bafyreihdaaikrsv4qkmfq6iis5hemw4jd64ponb7nlqpgjjijsq7sigswi",
-            "uri": "at://did:plc:lyr2nmjy7wmxadcfqdewmh7j/app.bsky.feed.post/3muwvbldlks26"
+            "cid": "bafyreifx7nn7dv3xpklh3wp2kilgsyhfvbqhwgp5kxaiwao7wyr6xh6wzi",
+            "uri": "at://did:plc:dzezcmpb3fhcpns4n4xm4ur5/app.bsky.feed.post/3n43w24sffi2m"
           },
           "root": {
-            "cid": "bafyreihdaaikrsv4qkmfq6iis5hemw4jd64ponb7nlqpgjjijsq7sigswi",
-            "uri": "at://did:plc:lyr2nmjy7wmxadcfqdewmh7j/app.bsky.feed.post/3muwvbldlks26"
+            "cid": "bafyreifx7nn7dv3xpklh3wp2kilgsyhfvbqhwgp5kxaiwao7wyr6xh6wzi",
+            "uri": "at://did:plc:dzezcmpb3fhcpns4n4xm4ur5/app.bsky.feed.post/3n43w24sffi2m"
           }
         },
-        "text": "@chicmojo.blacksky.app In a perfect world, we'd be cool neighbors and I'd gift you mad weed while we wax about our Carribean heritages over good food. I hope all your goals get met this week."
+        "text": "Congress’s failure to keep pace with technological advancement is a significant institutional deficiency. Both our digital rights and national security hang in the balance. Our legislative capacity must evolve accordingly.\n\nwiki.the1776.org/wiki/Convent..."
       },
-      "cid": "bafyreidzs5sxfkxiiheaseqp2qze4tu75jsgweu2neu3uv6aidochklu2u"
+      "cid": "bafyreifeubhccklsesuf4jli3idri7fz5atgts6jpzgp6y7pezktr4seqe"
     }
   },
   {
-    "did": "did:plc:z7aastbi2fnbhh4ahcublmdo",
-    "time_us": 1788971265011026,
+    "did": "did:plc:cqzt76f2qdlgi2gfo6czhjxp",
+    "time_us": 1796667233803120,
+    "cursor": 28267842155,
     "kind": "identity",
     "identity": {
-      "did": "did:plc:z7aastbi2fnbhh4ahcublmdo",
-      "seq": 33472073652,
-      "time": "2026-09-09T16:27:44.652Z"
+      "did": "did:plc:cqzt76f2qdlgi2gfo6czhjxp",
+      "seq": 36260033692,
+      "time": "2026-12-07T18:13:53.603Z"
     }
   },
   {
-    "did": "did:plc:z7aastbi2fnbhh4ahcublmdo",
-    "time_us": 1788971265015132,
-    "kind": "account",
-    "account": {
-      "active": true,
-      "did": "did:plc:z7aastbi2fnbhh4ahcublmdo",
-      "seq": 33472073653,
-      "time": "2026-09-09T16:27:44.652Z"
+    "did": "did:plc:cqzt2kuorqj4d57y6lidatcu",
+    "time_us": 1796667233803147,
+    "cursor": 28267842162,
+    "kind": "identity",
+    "identity": {
+      "did": "did:plc:cqzt2kuorqj4d57y6lidatcu",
+      "seq": 36260033701,
+      "time": "2026-12-07T18:13:53.627Z"
     }
   },
   {
-    "did": "did:plc:jv4kkqscl3ze3co4tguivexy",
-    "time_us": 1788971265035721,
+    "did": "did:plc:vx7uldkb2vyx6nvg3bkrbd6d",
+    "time_us": 1796667233803167,
+    "cursor": 28267842167,
     "kind": "commit",
     "commit": {
-      "rev": "3mv3xeg2heu2f",
-      "operation": "delete",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3muudjbbaan2y"
-    }
-  },
-  {
-    "did": "did:plc:akbqqhei3mpbsgh5k7xz7zcf",
-    "time_us": 1788971265058436,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xeg2h4o2c",
+      "rev": "3n43ws5uh6x2h",
       "operation": "create",
       "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xef7kdk2i",
+      "rkey": "3n43ws5setc2y",
       "record": {
         "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:43.903Z",
+        "createdAt": "2026-12-07T18:13:53.545Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreiabbbryyn3cylefn3h6kwgma6or5pj2elt65wbifr3woqru3sbxqu",
+            "uri": "at://did:plc:a4wzpl7hpxvvntj6hatvuhlw/app.bsky.feed.post/3n43t7srf6c2a"
+          }
+        },
         "langs": [
           "en"
         ],
-        "text": "Honestly, pissing off Samus sounds like a surefire way to waltz into a horribly painful death.\n\nThese guys just don't learn."
+        "text": "👏 👏 👏"
       },
-      "cid": "bafyreicntxsmishuzbhryggbud3dn2dhoozat5kebqv5bbui42gfyphoii"
+      "cid": "bafyreihn2uuahxgwwkfztfzypuue7jjm4okxgg66poptg3loteiofm43ri"
     }
   },
   {
-    "did": "did:plc:uzq5k6tx6sdtdu2dmt5xx563",
-    "time_us": 1788971265102238,
+    "did": "did:plc:fq3ku6hz354m55b6qjp4zmzk",
+    "time_us": 1796667233813306,
+    "cursor": 28267842174,
     "kind": "commit",
     "commit": {
-      "rev": "3mv3xeg5fa62m",
+      "rev": "3n43ws4uhff2x",
       "operation": "create",
       "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xeg3rns2j",
+      "rkey": "3n43wrzvxf22j",
       "record": {
         "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:44.827Z",
+        "createdAt": "2026-12-07T18:13:49.463Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 3000,
+                "width": 4000
+              },
+              "image": {
+                "$type": "blob",
+                "mimeType": "image/jpeg",
+                "ref": {
+                  "$link": "bafkreiflf64zmctngioxdfvynkhka5nwkxqcmr3tir6snxkgjarmhhxiny"
+                },
+                "size": 1595010
+              }
+            }
+          ]
+        },
         "facets": [
           {
             "features": [
               {
                 "$type": "app.bsky.richtext.facet#tag",
-                "tag": "haikuhorrorprompt"
+                "tag": "LO"
               }
             ],
             "index": {
-              "byteEnd": 114,
-              "byteStart": 96
+              "byteEnd": 41,
+              "byteStart": 38
             }
           },
           {
             "features": [
               {
                 "$type": "app.bsky.richtext.facet#tag",
-                "tag": "juice"
+                "tag": "NRK"
               }
             ],
             "index": {
-              "byteEnd": 121,
-              "byteStart": 115
+              "byteEnd": 156,
+              "byteStart": 152
+            }
+          }
+        ],
+        "langs": [
+          "nb"
+        ],
+        "text": "Denne autoritære skikkelsen kan ikke #LO stille seg bak. Han har glemt at vi har demokratiske prosesser og han mangler totalt virkelighetsforståelse \n#NRK"
+      },
+      "cid": "bafyreiefd4efhjve3e3sn2ty3rwhvagxsliwxj2vapquabpkv6pmumazcu"
+    }
+  },
+  {
+    "did": "did:plc:4qfifx5iher24l6gwm7l7zu5",
+    "time_us": 1796667233813317,
+    "cursor": 28267842175,
+    "kind": "commit",
+    "commit": {
+      "rev": "3n43ws5bkek26",
+      "operation": "create",
+      "collection": "app.bsky.feed.post",
+      "rkey": "3n43ws33sd22y",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-07T18:13:50.703Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 2346,
+                "width": 1320
+              },
+              "image": {
+                "$type": "blob",
+                "mimeType": "image/jpeg",
+                "ref": {
+                  "$link": "bafkreifzswe2vwlg74pbehsz2qygvkqdor5dcguefa5zqox55i3z5i4pbm"
+                },
+                "size": 1101389
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "A *checks notes* Indian-based opticians wanting me to confirm an already cancelled booking for a Manchester airport hotel at the end of the month.. seems perfectly legit.. think it’s time to leave a lovely message for Booking .com’s  AI bot to peruse.. 🫩😑😒"
+      },
+      "cid": "bafyreie7kb2bagkb7b2lg35ju754hk57vwaj4r744caiwegmp5ji67l24e"
+    }
+  },
+  {
+    "did": "did:plc:cqzt6favqdbnawtsnulzri27",
+    "time_us": 1796667233903086,
+    "cursor": 28267842180,
+    "kind": "identity",
+    "identity": {
+      "did": "did:plc:cqzt6favqdbnawtsnulzri27",
+      "seq": 36260033705,
+      "time": "2026-12-07T18:13:53.569Z"
+    }
+  },
+  {
+    "did": "did:plc:y2xbtjqnl4oqqcfl6zsdz72z",
+    "time_us": 1796667233903110,
+    "cursor": 28267842181,
+    "kind": "commit",
+    "commit": {
+      "rev": "3n43ws5xzqo2e",
+      "operation": "create",
+      "collection": "app.bsky.feed.post",
+      "rkey": "3n43ws6j5ds2u",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-07T18:13:54.292Z",
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreihrev6dbldm3amhncgbja4yssliqf4xfkyqbzoii66hpmlic3f37u",
+            "uri": "at://did:plc:u6b2xtkjlq4uh6aq6gxzl7ew/app.bsky.feed.post/3n43wijhucs2d"
+          },
+          "root": {
+            "cid": "bafyreicepkyklr3ytoeioednzav5ungdwkllnqccxqjb7sc235nj6gx5fa",
+            "uri": "at://did:plc:vvqsrco2btdcz72b63ammu4i/app.bsky.feed.post/3n3zdfh7was2a"
+          }
+        },
+        "text": "Okay. Thank you! 😊"
+      },
+      "cid": "bafyreibziar2kteb5b4zljf37srpc5zvl5byt2chzu3m2y64lbw6qv2clm"
+    }
+  },
+  {
+    "did": "did:plc:f4lpmqm4lwct7bganzsyuup7",
+    "time_us": 1796667233903153,
+    "cursor": 28267842188,
+    "kind": "commit",
+    "commit": {
+      "rev": "3n43ws5ujla2a",
+      "operation": "create",
+      "collection": "app.bsky.feed.post",
+      "rkey": "3n43ws4if3c2y",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-07T18:13:52.168Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "ALT: Undercover Sneaky",
+            "thumb": {
+              "$type": "blob",
+              "mimeType": "image/jpeg",
+              "ref": {
+                "$link": "bafkreibrpoigtwjsujkjzginbbveobf3qjosvedz6wr74cgjewdtne2afi"
+              },
+              "size": 38559
+            },
+            "title": "Undercover Sneaky",
+            "uri": "https://static.klipy.com/ii/39f2394ae36df6e199be9eb7c9fa1012/83/59/ii0EBNjN.gif?hh=373&ww=498&mp4=8rHjf4LBKemEy&webm=jnHjOXsC2SU7vCyiFd"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "reply": {
+          "parent": {
+            "cid": "bafyreibdbiufizmedocllfpcor3z3tpel7gebaiecegvd4go4ysq7hdt7y",
+            "uri": "at://did:plc:fbr64nq4xwbya6bjllxhupkp/app.bsky.feed.post/3n43q2qlxes2n"
+          },
+          "root": {
+            "cid": "bafyreicchumtjtu43bepzn4fnttonx3c2dsjz7p2ue7xaafmxv4iatvqyq",
+            "uri": "at://did:plc:f4lpmqm4lwct7bganzsyuup7/app.bsky.feed.post/3n43oma4ypc2c"
+          }
+        },
+        "text": "Oh dear..."
+      },
+      "cid": "bafyreiderifbfygjqat7um3th2ny6cjn7b4vdlxrrtwlcwczi42zoj3awi"
+    }
+  },
+  {
+    "did": "did:plc:gxsnxnjp56ucnt6oc7aeipsl",
+    "time_us": 1796667233903211,
+    "cursor": 28267842200,
+    "kind": "commit",
+    "commit": {
+      "rev": "3n43ws5hf2725",
+      "operation": "create",
+      "collection": "app.bsky.feed.post",
+      "rkey": "3n43ws5h67h25",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-07T18:13:51.000Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "",
+            "thumb": {
+              "$type": "blob",
+              "mimeType": "image/jpeg",
+              "ref": {
+                "$link": "bafkreie6x5qf452pqdkfxzegojnuldpohuhdg4imtydvvmb2scdyd4epqq"
+              },
+              "size": 14355
+            },
+            "title": "FENDI 8BR600 Shoulder Bags 7A Quality",
+            "uri": "https://replicahermes.net/products/fendi-8br600-shoulder-bags-7a-quality-21465"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "8BR600"
+              }
+            ],
+            "index": {
+              "byteEnd": 45,
+              "byteStart": 38
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "Bags"
+              }
+            ],
+            "index": {
+              "byteEnd": 51,
+              "byteStart": 46
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "Shoulder"
+              }
+            ],
+            "index": {
+              "byteEnd": 61,
+              "byteStart": 52
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "FENDI"
+              }
+            ],
+            "index": {
+              "byteEnd": 68,
+              "byteStart": 62
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "Finds"
+              }
+            ],
+            "index": {
+              "byteEnd": 75,
+              "byteStart": 69
+            }
+          }
+        ],
+        "langs": [
+          "en-US"
+        ],
+        "text": "FENDI 8BR600 Shoulder Bags 7A Quality #8BR600 #Bags #Shoulder #FENDI #Finds"
+      },
+      "cid": "bafyreid2blsylk73ypn7lft57g2fzlulrpvpbdcjaib2mlrlpfclbamix4"
+    }
+  },
+  {
+    "did": "did:plc:324zblett3fka3pvnmitjz4b",
+    "time_us": 1796667233903267,
+    "cursor": 28267842213,
+    "kind": "commit",
+    "commit": {
+      "rev": "3n43ws5zyeb2v",
+      "operation": "create",
+      "collection": "app.bsky.feed.post",
+      "rkey": "3n43ws6nou22p",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-07T18:13:54.440Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "~Queen Hamster~is on a trail (Paper trails) Puzzle on a Monday can I do it? | Streaming paper trail.",
+            "thumb": {
+              "$type": "blob",
+              "mimeType": "image/jpeg",
+              "ref": {
+                "$link": "bafkreidia3l7t733xfqhmkoccfz2ed7jusdph4q77dgmgafyg4yn2eijiu"
+              },
+              "size": 66236
+            },
+            "title": "hampterofallhamster - Live on Twitch",
+            "uri": "https://www.twitch.tv/hampterofallhamster"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.twitch.tv/hampterofallhamster"
+              }
+            ],
+            "index": {
+              "byteEnd": 78,
+              "byteStart": 49
             }
           }
         ],
         "langs": [
           "en"
         ],
-        "text": "A new juice bar opened\neveryone wanted to try their drinks, but\nonly they knew what was inside.\n#haikuhorrorprompt\n#juice"
+        "text": "Good after morning Im playing Paper Trails today www.twitch.tv/hampterofall... can da hammy do puzzle in the morning on a Monday?Find out"
       },
-      "cid": "bafyreiej5o76fbbtxyvdrlerznlx2b3fc6ll436mkhijyhufabspy3qkfu"
+      "cid": "bafyreigobicwpbglb3j4v4htl5sypa54tsvcyobc5sefbjzf7g7fbgxjte"
     }
   },
   {
-    "did": "did:plc:5adp5teay5dvbmut4xlsuvbf",
-    "time_us": 1788971265110520,
+    "did": "did:plc:brucodfnbp2kr43yhbgd3lq6",
+    "time_us": 1796667233913705,
+    "cursor": 28267842222,
     "kind": "commit",
     "commit": {
-      "rev": "3mv3xeg5pmc2i",
+      "rev": "3n43ws5u7kp2b",
       "operation": "create",
       "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xefyl4k2i",
+      "rkey": "3n43ws55iuc2e",
       "record": {
         "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:44.722Z",
-        "langs": [
-          "en"
-        ],
-        "reply": {
-          "parent": {
-            "cid": "bafyreicwpiznbaf7usjepw6kq63d4bek3i6nfgvifprw3emojef6qidxc4",
-            "uri": "at://did:plc:iiofy6mupgapoiz2b3lgfyr7/app.bsky.feed.post/3mv3utylj722o"
-          },
-          "root": {
-            "cid": "bafyreihz4r7i2j24z5a7ujnylj55a3rastm46xiusbaojxmj4hd3wi4axu",
-            "uri": "at://did:plc:iiofy6mupgapoiz2b3lgfyr7/app.bsky.feed.post/3mv3sitxtys2o"
+        "createdAt": "2026-12-07T18:13:52.856Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreih2zmqyfn2plt62kk2lk3f7frow65iketiohjkptgytkrtwqbndye",
+            "uri": "at://did:plc:htozz7cklgxvzxbzhfjm4djh/app.bsky.feed.post/3n42lycmff22n"
           }
         },
-        "text": "I would watch this movie"
-      },
-      "cid": "bafyreicmgke54u6wbfg5t66iq2tajr4sf7byzoifyd52lbw2klfzvscrwm"
-    }
-  },
-  {
-    "did": "did:plc:airyg6rpamdhuzup5atwpvgt",
-    "time_us": 1788971265122543,
-    "kind": "commit",
-    "commit": {
-      "rev": "3mv3xeftwq222",
-      "operation": "create",
-      "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xeeziy22f",
-      "record": {
-        "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:43.705Z",
         "langs": [
           "en"
         ],
-        "text": "Oh age of calamity gets a new version"
+        "text": "Thank you to Mr. Guthrie for his service to Alberta.\n\nAnd I like the definitely maybe ... hear us Thomas?"
       },
-      "cid": "bafyreiaecchq326ujyzqhjupazrof4fyv5qfbmt5iki7ocxd673kpfqfvy"
+      "cid": "bafyreihbzhu2rybhvdr5nzlx6og3zp2vpgqphofk745yy6fgzktge4ewwq"
     }
   },
   {
-    "did": "did:plc:vhfyufn46mxactly4jg4lo3e",
-    "time_us": 1788971265126226,
+    "did": "did:plc:cqzt3vit7r4msflvoaomvlcx",
+    "time_us": 1796667233985078,
+    "cursor": 28267842228,
+    "kind": "identity",
+    "identity": {
+      "did": "did:plc:cqzt3vit7r4msflvoaomvlcx",
+      "seq": 36260033758,
+      "time": "2026-12-07T18:13:53.803Z"
+    }
+  },
+  {
+    "did": "did:plc:wqc6nvmwlo7gh6zakaukxsdj",
+    "time_us": 1796667233985178,
+    "cursor": 28267842253,
     "kind": "commit",
     "commit": {
-      "rev": "3mv3xeg2agx2i",
+      "rev": "3n43ws5firf2f",
       "operation": "create",
       "collection": "app.bsky.feed.post",
-      "rkey": "3mv3xefqidc2c",
+      "rkey": "3n43ws5fftn2f",
       "record": {
+        "": "app.bsky.feed.post",
         "$type": "app.bsky.feed.post",
-        "createdAt": "2026-09-09T16:27:44.458Z",
-        "langs": [
-          "ja"
+        "createdAt": "2026-12-07T18:14:08Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "ICE stopping work vehicle this morning on 10fwy at the Cook ",
+              "image": {
+                "$type": "blob",
+                "mimeType": "image/png",
+                "ref": {
+                  "$link": "bafkreiekz3or3enwdp5idkfmpggl7mpwdjzerwaky35onsjjb53mx6b7rq"
+                },
+                "size": 901064
+              }
+            }
+          ]
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.stopice.net?alert=1796667114778"
+              }
+            ],
+            "index": {
+              "byteEnd": 205,
+              "byteStart": 161
+            }
+          }
         ],
-        "text": "🐱：博士，您明明知道我的感情\n🐰：“卢西恩，你该不会是想告诉我……喜欢我吧？”\n🐱：“嗯。”（喝茶）\n🐰内心（开始错乱）:内心：我怎么问出来了？ 他怎么还承认了？ 等等，我现在是不是必须回答？ 喜欢究竟应该如何界定？亲密关系是否必须—— 糟糕糟糕糟糕糟糕 异常信息需要处理 卢西恩这家伙是不是好久没体检了 脑子是不是坏了 医疗部都在做什么啊啊啊啊 不对不对 说不定是...? 对 一定是因为酒神权能改变了他 一定是这个\n🐰：......或许是我们相处太久了，长期共同作战共同办公产生了依赖心理，所以你这个一定是可以治疗的问题，需要医疗部的人来疏导！我们找个心理医生"
+        "text": "SIGHTING - i-10 AND COOK AVE PALM DESERT CA 92211 - ICE stopping work vehicle this morning on 10fwy at the Cook ave exit in Palm Desert approx 7:40AM MORE INFO:  https://www.stopice.net?alert=1796667114778"
       },
-      "cid": "bafyreihm5nizzizkexn6y7nrrawbtdgkdcajvfmkid6oxmwp5c2j2lh24a"
+      "cid": "bafyreicucjtdrgwbtgb6vm2seo6veyqpf2ahm6g5mlth4rulehzjhfdow4"
     }
   }
 ]
